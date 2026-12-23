@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the specific revision you used and the original studies linked in each case note."
+title: "Science Audit: reproducible comparisons of clinical study results"
+type: software
+authors:
+  - family-names: Neal
+    given-names: Kevin M.
+repository-code: "https://github.com/kevinmneal/science-audit"
+abstract: "Reproducible comparisons of reported surgical outcomes, meta-analysis weights and mortality counts. OpenAI Codex assisted with discovery, extraction, analysis and writing."
+keywords:
+  - reproducibility
+  - meta-analysis
+  - research integrity

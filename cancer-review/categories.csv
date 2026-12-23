@@ -1,0 +1,9 @@
+study,exp_n,control_n,category,exp_count,control_count,weight
+Shi 2020,46,45,severe,2,6,12.7
+Yang 2022,44,44,severe,0,0,12.3
+Shi 2020,46,45,moderate,1,8,12.7
+Yang 2022,44,44,moderate,10,14,12.3
+Shi 2020,46,45,mild,20,14,12.7
+Yang 2022,44,44,mild,14,15,12.3
+Shi 2020,46,45,non-depressed,23,17,12.7
+Yang 2022,44,44,non-depressed,20,15,12.3

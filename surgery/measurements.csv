@@ -1,0 +1,105 @@
+report,table,row,cell,measure,time,arm,n,mean,sd
+breast,2,3,2,Anxiety,before care,Control,50,7.31,0.51
+breast,2,4,2,Anxiety,before care,Observation,50,7.30,0.52
+breast,2,3,3,Anxiety,after care,Control,50,4.03,1.24
+breast,2,4,3,Anxiety,after care,Observation,50,2.35,0.26
+breast,2,3,4,Depression,before care,Control,50,6.00,0.13
+breast,2,4,4,Depression,before care,Observation,50,6.01,0.12
+breast,2,3,5,Depression,after care,Control,50,3.37,0.34
+breast,2,4,5,Depression,after care,Observation,50,1.57,0.30
+breast,2,3,6,Fatigue,before care,Control,50,5.54,0.45
+breast,2,4,6,Fatigue,before care,Observation,50,5.53,0.44
+breast,2,3,7,Fatigue,after care,Control,50,3.95,0.32
+breast,2,4,7,Fatigue,after care,Observation,50,2.27,0.41
+breast,2,3,8,Anger,before care,Control,50,6.25,0.32
+breast,2,4,8,Anger,before care,Observation,50,6.26,0.31
+breast,2,3,9,Anger,after care,Control,50,4.71,0.51
+breast,2,4,9,Anger,after care,Observation,50,2.95,0.52
+breast,4,4,2,HR,day before,Control,50,78.75,9.22
+breast,4,3,2,HR,day before,Observation,50,78.74,3.23
+breast,4,7,2,HR,during,Control,50,86.34,6.53
+breast,4,6,2,HR,during,Observation,50,79.35,1.57
+breast,4,10,2,HR,end,Control,50,82.23,3.57
+breast,4,9,2,HR,end,Observation,50,78.27,2.14
+breast,4,4,3,MAP,day before,Control,50,15.83,2.10
+breast,4,3,3,MAP,day before,Observation,50,11.97,1.14
+breast,4,7,3,MAP,during,Control,50,15.03,3.26
+breast,4,6,3,MAP,during,Observation,50,12.17,2.24
+breast,4,10,3,MAP,end,Control,50,13.25,2.82
+breast,4,9,3,MAP,end,Observation,50,11.27,8.23
+breast,4,4,4,NE,day before,Control,50,224.25,24.24
+breast,4,3,4,NE,day before,Observation,50,223.24,14.25
+breast,4,7,4,NE,during,Control,50,417.42,37.79
+breast,4,6,4,NE,during,Observation,50,278.39,26.75
+breast,4,10,4,NE,end,Control,50,316.23,20.57
+breast,4,9,4,NE,end,Observation,50,234.18,11.68
+breast,4,4,5,E,day before,Control,50,98.27,17.07
+breast,4,3,5,E,day before,Observation,50,95.91,13.02
+breast,4,7,5,E,during,Control,50,186.75,20.27
+breast,4,6,5,E,during,Observation,50,134.73,10.48
+breast,4,10,5,E,end,Control,50,154.15,15.64
+breast,4,9,5,E,end,Observation,50,112.14,25.21
+breast,5,2,2,Pain,2 h,Control,50,4.37,0.14
+breast,5,3,2,Pain,2 h,Observation,50,4.23,0.57
+breast,5,2,3,Pain,6 h,Control,50,3.77,0.23
+breast,5,3,3,Pain,6 h,Observation,50,3.25,0.82
+breast,5,2,4,Pain,12 h,Control,50,3.51,0.21
+breast,5,3,4,Pain,12 h,Observation,50,2.23,0.57
+breast,5,2,5,Pain,24 h,Control,50,2.64,0.66
+breast,5,3,5,Pain,24 h,Observation,50,1.75,0.25
+cesarean,1,3,2,Anxiety,before care,Control,50,7.31,0.51
+cesarean,1,4,2,Anxiety,before care,Observation,50,7.30,0.52
+cesarean,1,3,3,Anxiety,after care,Control,50,4.03,1.24
+cesarean,1,4,3,Anxiety,after care,Observation,50,2.35,0.26
+cesarean,1,3,4,Depression,before care,Control,50,6.00,0.13
+cesarean,1,4,4,Depression,before care,Observation,50,6.01,0.12
+cesarean,1,3,5,Depression,after care,Control,50,3.37,0.34
+cesarean,1,4,5,Depression,after care,Observation,50,1.57,0.30
+cesarean,2,4,2,HR,day before,Control,50,78.75,9.22
+cesarean,2,3,2,HR,day before,Observation,50,78.74,3.23
+cesarean,2,7,2,HR,during,Control,50,86.34,6.53
+cesarean,2,6,2,HR,during,Observation,50,79.35,1.57
+cesarean,2,10,2,HR,end,Control,50,82.23,3.57
+cesarean,2,9,2,HR,end,Observation,50,78.27,2.14
+cesarean,2,4,3,MAP,day before,Control,50,15.83,2.10
+cesarean,2,3,3,MAP,day before,Observation,50,11.97,1.14
+cesarean,2,7,3,MAP,during,Control,50,15.03,3.26
+cesarean,2,6,3,MAP,during,Observation,50,12.17,2.24
+cesarean,2,10,3,MAP,end,Control,50,13.25,2.82
+cesarean,2,9,3,MAP,end,Observation,50,11.27,8.23
+cesarean,2,4,4,NE,day before,Control,50,224.25,24.24
+cesarean,2,3,4,NE,day before,Observation,50,223.24,14.25
+cesarean,2,7,4,NE,during,Control,50,417.42,37.79
+cesarean,2,6,4,NE,during,Observation,50,278.39,26.75
+cesarean,2,10,4,NE,end,Control,50,316.23,20.57
+cesarean,2,9,4,NE,end,Observation,50,234.18,11.68
+cesarean,2,4,5,E,day before,Control,50,98.27,17.07
+cesarean,2,3,5,E,day before,Observation,50,95.91,13.02
+cesarean,2,7,5,E,during,Control,50,186.75,20.27
+cesarean,2,6,5,E,during,Observation,50,134.73,10.48
+cesarean,2,10,5,E,end,Control,50,154.15,15.64
+cesarean,2,9,5,E,end,Observation,50,112.14,25.21
+cesarean,3,2,2,Pain,2 h,Control,50,4.37,0.14
+cesarean,3,3,2,Pain,2 h,Observation,50,4.23,0.57
+cesarean,3,2,3,Pain,6 h,Control,50,3.77,0.23
+cesarean,3,3,3,Pain,6 h,Observation,50,3.25,0.82
+cesarean,3,2,4,Pain,12 h,Control,50,3.51,0.21
+cesarean,3,3,4,Pain,12 h,Observation,50,2.23,0.57
+cesarean,3,2,5,Pain,24 h,Control,50,2.64,0.66
+cesarean,3,3,5,Pain,24 h,Observation,50,1.75,0.25
+cervical,2,3,2,Anxiety,before care,Control,57,6.31,0.51
+cervical,2,4,2,Anxiety,before care,Observation,57,6.30,0.52
+cervical,2,3,3,Anxiety,after care,Control,57,4.03,1.24
+cervical,2,4,3,Anxiety,after care,Observation,57,2.35,0.26
+cervical,2,3,4,Depression,before care,Control,57,6.00,0.13
+cervical,2,4,4,Depression,before care,Observation,57,6.01,0.12
+cervical,2,3,5,Depression,after care,Control,57,3.37,0.34
+cervical,2,4,5,Depression,after care,Observation,57,1.57,0.30
+cervical,2,3,6,Fatigue,before care,Control,57,5.54,0.45
+cervical,2,4,6,Fatigue,before care,Observation,57,5.53,0.44
+cervical,2,3,7,Fatigue,after care,Control,57,3.95,0.32
+cervical,2,4,7,Fatigue,after care,Observation,57,2.27,0.41
+cervical,2,3,8,Anger,before care,Control,57,6.25,0.32
+cervical,2,4,8,Anger,before care,Observation,57,6.26,0.31
+cervical,2,3,9,Anger,after care,Control,57,4.71,0.51
+cervical,2,4,9,Anger,after care,Observation,57,2.95,0.52
