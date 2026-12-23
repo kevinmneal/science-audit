@@ -1,10 +1,14 @@
-# All 40 pairs, matched by measure, time and arm
+# All 40 matching pairs
 
-Both reports give 50 people per arm. Values are mean ± SD. Observation denotes the intervention group in each study. The table numbers refer respectively to [Chen, retracted](https://doi.org/10.1155/2022/1853754) and [Cheng](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm). The [source coordinates](measurements.csv) include row and cell numbers.
+Each entry gives a mean ± standard deviation for 50 people. Both papers call the intervention group “Observation.” Times are labels relative to each procedure or care period. The studies describe different interventions.
 
-## Physiological measurements · Tables 4 and 2
+[Source rows and cells](measurements.csv) · [Interpretation](README.md) · [How to reproduce this page](../METHODS.md)
 
-|Measure|Time|Group|Breast surgery|Cesarean delivery|
+## Physiology
+
+[Cheng, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T2) and [Chen, Table 4 (retracted)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab4)
+
+|Measure|Time|Group|Cesarean|Breast surgery|
 |---|---|---|---:|---:|
 |Heart rate (/min)|day before|Control|78.75 ± 9.22|78.75 ± 9.22|
 |Heart rate (/min)|day before|Observation|78.74 ± 3.23|78.74 ± 3.23|
@@ -31,9 +35,11 @@ Both reports give 50 people per arm. Values are mean ± SD. Observation denotes 
 |Epinephrine (ng/L)|end|Control|154.15 ± 15.64|154.15 ± 15.64|
 |Epinephrine (ng/L)|end|Observation|112.14 ± 25.21|112.14 ± 25.21|
 
-## Mood · Tables 2 and 1
+## Anxiety and depression
 
-|Measure|Time|Group|Breast surgery|Cesarean delivery|
+[Cheng, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T1) and [Chen, Table 2 (retracted)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab2)
+
+|Measure|Time|Group|Cesarean|Breast surgery|
 |---|---|---|---:|---:|
 |Anxiety|before care|Control|7.31 ± 0.51|7.31 ± 0.51|
 |Anxiety|before care|Observation|7.30 ± 0.52|7.30 ± 0.52|
@@ -44,9 +50,11 @@ Both reports give 50 people per arm. Values are mean ± SD. Observation denotes 
 |Depression|after care|Control|3.37 ± 0.34|3.37 ± 0.34|
 |Depression|after care|Observation|1.57 ± 0.30|1.57 ± 0.30|
 
-## Pain · Tables 5 and 3
+## Pain
 
-|Measure|Time|Group|Breast surgery|Cesarean delivery|
+[Cheng, Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T3) and [Chen, Table 5 (retracted)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab5)
+
+|Measure|Time|Group|Cesarean|Breast surgery|
 |---|---|---|---:|---:|
 |Pain|2 h|Control|4.37 ± 0.14|4.37 ± 0.14|
 |Pain|2 h|Observation|4.23 ± 0.57|4.23 ± 0.57|
@@ -57,16 +65,16 @@ Both reports give 50 people per arm. Values are mean ± SD. Observation denotes 
 |Pain|24 h|Control|2.64 ± 0.66|2.64 ± 0.66|
 |Pain|24 h|Observation|1.75 ± 0.25|1.75 ± 0.25|
 
-## Test statistics and printed probabilities
+## Test statistics and P values
 
-Zero is a printed label. It does not mean that the probability is exactly zero.
+These [tests](tests.csv) are separate from the 40 pairs. A printed zero reflects the paper’s display precision.
 
-|Measure|Time|Test|Breast|Cesarean|Breast P|Cesarean P|
+|Measure|Time|Test|Cesarean|Breast|Cesarean P|Breast P|
 |---|---|---|---:|---:|---:|---:|
 |Anxiety|before care|t|0.033|0.033|0.974|0.974|
-|Anxiety|after care|t|9.376|9.376|0.000|0|
-|Depression|before care|t|-0.400|-0.4|0.690|0.69|
-|Depression|after care|t|28.070|28.07|0.000|0|
+|Anxiety|after care|t|9.376|9.376|0|0.000|
+|Depression|before care|t|-0.4|-0.400|0.69|0.690|
+|Depression|after care|t|28.07|28.070|0|0.000|
 |Pain|2 h|F|2.844|2.844|0.009|0.009|
 |Pain|6 h|F|18.641|18.641|0.000|0.000|
 |Pain|12 h|F|222.001|222.001|0.000|0.000|

@@ -1,70 +1,76 @@
-# Two surgical reports share 40 means and standard deviations
+# The same 40 pairs in two surgical studies
 
-[All 40 pairs](comparison.md) · [Measurement coordinates](measurements.csv) · [Printed tests](tests.csv) · [Calculation](check.py) · [Source extraction](extract.py)
+The [cesarean study](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm) describes a retrospective comparison of women receiving rapid massive transfusions during delivery. The [breast surgery report](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/) describes random assignment to different nursing interventions. Both report 50 women in each group.
 
-Both reports describe 100 women, 50 in each arm. A report of breast cancer surgery describes random allocation. A report of cesarean delivery with rapid massive transfusion describes a retrospective comparison. The group mean ages in the first paper, 54.73 and 55.02, are higher than the oldest reported ages in the second, 45 and 42. The two cohorts as described cannot be identical.
+**The two cohorts as described cannot be the same.** The breast surgery groups have mean ages of 54.73 and 55.02. The oldest women reported in the cesarean groups are 45 and 42.
 
-## One row to check by eye
+## Start with one control row
 
-These are the control groups during the procedures. Each cell is a mean with its standard deviation (SD).
+In the first paper, look under “Childbirth in progress.” In the second, look under “Operation in progress.” Each cell gives a mean ± standard deviation (SD).
 
-| Source | Heart rate per minute | Mean arterial pressure, kPa | Norepinephrine, ng/L | Epinephrine, ng/L |
-|---|---:|---:|---:|---:|
-| [Chen, breast surgery, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab4) | 86.34 ± 6.53 | 15.03 ± 3.26 | 417.42 ± 37.79 | 186.75 ± 20.27 |
-| [Cheng, cesarean delivery, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T2) | 86.34 ± 6.53 | 15.03 ± 3.26 | 417.42 ± 37.79 | 186.75 ± 20.27 |
+| Measure | [Cesarean, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T2) | [Breast surgery, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab4) |
+|---|---:|---:|
+| Heart rate, beats/min | 86.34 ± 6.53 | 86.34 ± 6.53 |
+| Mean arterial pressure, kPa | 15.03 ± 3.26 | 15.03 ± 3.26 |
+| Norepinephrine, ng/L | 417.42 ± 37.79 | 417.42 ± 37.79 |
+| Epinephrine, ng/L | 186.75 ± 20.27 | 186.75 ± 20.27 |
 
-Both results sections describe control heart rate and pressure rising above baseline and ending above it. In both tables heart rate follows that pattern. Pressure falls from **15.83 to 15.03 to 13.25 kPa**. Describing the two variables together could explain the prose error. The question remains why the same summaries appear for two different operations.
+Look just above each table. Both Results sections describe heart rate and blood pressure together and say both ended above baseline. This fits heart rate (78.75 → 86.34 → 82.23) but contradicts pressure (15.83 → 15.03 → 13.25). Describing both variables in one sentence could explain that error. It leaves the matching values unexplained.
 
-| Cesarean table | Breast table | Matching positions |
+## How far does the match go?
+
+| Cheng, cesarean | Chen, breast surgery | Pairs that match |
 |---|---|---:|
-| 1 · Anxiety and depression | 2 · First two domains | 8 of 8 |
-| 2 · Physiology | 4 · All four variables at three times | 24 of 24 |
-| 3 · Pain | 5 · Four time points | 8 of 8 |
+| [Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T1) · Anxiety and depression | [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab2) · First two domains | 8 of 8 |
+| [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T2) · Four physiological measures | [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab4) · Both groups, three times | 24 of 24 |
+| [Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T3) · Pain | [Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab5) · 2, 6, 12 and 24 hours | 8 of 8 |
 
-This covers every mean and SD in those three cesarean tables. It excludes baseline prose and the fourth table. Eight test statistics and eight reported P values also agree numerically. These quantities depend on the underlying summaries. The match count describes positions, with no random-match probability assigned.
+[All 40 pairs](comparison.md) are numerically identical at the displayed precision. The pairs occupy corresponding positions by outcome, group and time relative to each study’s procedure or care period. That mapping does not assume identical protocols. The 40 pairs are distinct, but measurements on the same groups can be correlated. The [eight test statistics and eight P values](tests.csv) also agree numerically and depend on the underlying summaries.
 
-## Chronology
+## Chronology and possible links
 
-| Date | Public record |
+| Date | Record |
 |---|---|
-| 7 Jun 2022 | [Chen et al.](https://doi.org/10.1155/2022/1853754) report breast cancer surgery between March 2019 and June 2021. |
-| 21 Apr 2023 | [Li et al.](https://doi.org/10.1097/MD.0000000000033504) report a cervical cancer surgery study. See the separate comparison below. |
-| 27 Sep 2023 | [The publisher retracts Chen](https://doi.org/10.1155/2023/9836745). The notice describes integrity concerns. |
-| 11 Oct 2023 | [The journal records receipt of Cheng](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm), 14 days after the retraction. |
-| 6 Jan 2024 | [Cheng et al.](https://doi.org/10.12998/wjcc.v12.i1.51) report cesarean transfusions between June 2019 and June 2021. |
+| 7 Jun 2022 | [Chen et al.](https://doi.org/10.1155/2022/1853754) publish the breast surgery study covering March 2019 to June 2021. |
+| 21 Apr 2023 | [Li et al.](https://doi.org/10.1097/MD.0000000000033504) publish the cervical cancer study discussed below. |
+| 27 Sep 2023 | [The publisher retracts Chen](https://pmc.ncbi.nlm.nih.gov/articles/PMC10551207/), citing problems with the publication process and reporting of human research. The notice leaves author awareness and involvement unresolved. |
+| 11 Oct 2023 | [Cheng’s journal records receipt](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm) of the cesarean manuscript, 14 days after the retraction. |
+| 6 Jan 2024 | [Cheng et al.](https://doi.org/10.12998/wjcc.v12.i1.51) publish the cesarean study covering June 2019 to June 2021. |
 
-The reported recruitment periods overlap and the affiliations contain similar hospital names in Wuhan. Shared personnel, records or templates deserve consideration. Dates of receipt cannot establish when the material was prepared or who knew about the retraction. No reference to the breast study was located in the cesarean bibliography. The public [review](https://f6publishing.blob.core.windows.net/2288648b-5064-4bd1-b971-638fcf79b7d8/WJCC-12-51-peer-reviews.pdf) and [response](https://f6publishing.blob.core.windows.net/2288648b-5064-4bd1-b971-638fcf79b7d8/WJCC-12-51-answering-reviewers.pdf) do not discuss the overlap.
+The periods overlap. The affiliations include Wuhan Third Hospital and Wuhan No. 3 Hospital. Cheng’s ethics statement names Sichuan Provincial People’s Hospital. These details leave open the possibility of shared materials and do not establish common recruitment. Receipt dates cannot establish when tables were prepared or who knew of a retraction.
 
-## Two checks within the cesarean study
+Cheng’s bibliography contains no apparent citation to Chen. The public [peer review](https://f6publishing.blob.core.windows.net/2288648b-5064-4bd1-b971-638fcf79b7d8/WJCC-12-51-peer-reviews.pdf) and [response](https://f6publishing.blob.core.windows.net/2288648b-5064-4bd1-b971-638fcf79b7d8/WJCC-12-51-answering-reviewers.pdf) do not discuss this overlap.
 
-**Complications.** The [methods](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm) put predictive care in the observation group. The abstract and results report 18% complications in that group and 4% in controls. [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T4) gives 2/50 (4%) in the observation group and 9/50 (18%) in controls. The conclusion favors the table’s direction. A label swap in the prose is plausible. Swapping the two arms cannot change the chi-square statistic, so it cannot resolve the discrepancy.
+## Within the cesarean paper
 
-**Ages.** For 50 people with a sample SD of s, squared distances from the mean sum to 49s². One person alone cannot contribute more. If the stated ranges are observed ages, each arm fails even after allowing a half-year of rounding on the maximum and 0.005 on the printed mean and SD.
+**Complications.** The [methods](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm) assign predictive nursing to the observation group. The abstract and Results give 18% complications in that group and 4% in controls. [Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T4) reverses the direction, with 2/50 (4%) in the observation group and 9/50 (18%) in controls. The conclusion follows the table. A group label may have been reversed in the prose. Swapping groups leaves the chi-square statistic unchanged, so the statistic cannot resolve the conflict. Table 4 is outside the 40 pairs.
 
-| Group | Mean ± SD | Range | Smallest squared distance of the oldest person | Largest allowed total for 50 |
+**Ages.** With 50 people and sample SD *s*, the sum of all 50 squared distances from the mean is 49*s*². In [each group](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/pdf/#page=4), the oldest person alone would exceed that entire sum. The calculation allows a half-year of rounding on the maximum and 0.005 on each printed mean and SD.
+
+| Group | Age, mean ± SD | Range | Minimum for oldest, years² | Maximum for all 50, years² |
 |---|---:|---:|---:|---:|
-| Control | 32.21 ± 1.21 | 25–45 | (44.5 − 32.215)² = 150.92 | 49 × 1.215² = 72.34 |
-| Predictive | 31.30 ± 1.30 | 26–42 | (41.5 − 31.305)² = 103.94 | 49 × 1.305² = 83.45 |
+| Control | 32.21 ± 1.21 | 25–45 | (44.5 − 32.215)² ≈ 150.92 | 49 × 1.215² ≈ 72.34 |
+| Predictive | 31.30 ± 1.30 | 26–42 | (41.5 − 31.305)² ≈ 103.94 | 49 × 1.305² ≈ 83.45 |
 
-Even a population SD using divisor 50 fails. Incorrect ranges or mislabeled dispersion statistics could change the interpretation. The numbers are in the [baseline paragraph on PDF page 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/pdf/#page=4).
+Using divisor 50 also fails. This assumes observed age ranges and correctly labeled SDs. Separately, the inclusion criteria require at least 38 weeks of gestation. The reported ranges start at 36 and 35.5 weeks.
 
-## A third study reports 57 patients per arm
+## A third comparison with 57 women per group
 
-[Li et al., cervical cancer surgery, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10118314/#T2) and [Chen Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab2) have the same 16 SDs. Fourteen of the 16 means match. Li’s two baseline anxiety means are each one point lower. **Every after-care pair agrees** although Li reports 57 patients per arm and Chen reports 50.
+[Li’s cervical cancer surgery study, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10118314/#T2) matches [Chen’s full mood table](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab2) on all 16 SDs and 14 of 16 means. Both baseline anxiety means are one point lower in Li. All eight after-care pairs match. The bylines of Li and Cheng share the name Li-Ping Li and a Wuhan No. 1 Hospital affiliation.
 
-| After care | Control in both | Intervention in both | Chen t, n = 50 per arm | Li t, n = 57 per arm | Li P |
+| After care | Control in both | Intervention in both | Chen *t*, 50 per group | Li *t*, 57 per group | Li Table 2 *P* |
 |---|---:|---:|---:|---:|---:|
 | Anxiety | 4.03 ± 1.24 | 2.35 ± 0.26 | 9.376 | 10.011 | .017 |
 | Depression | 3.37 ± 0.34 | 1.57 ± 0.30 | 28.070 | 29.971 | .009 |
 | Fatigue | 3.95 ± 0.32 | 2.27 ± 0.41 | 22.841 | 24.387 | .012 |
 | Anger | 4.71 ± 0.51 | 2.95 ± 0.52 | 17.087 | 18.243 | <.001 |
 
-Changing only the group size in an ordinary independent two-sample t calculation reproduces **all eight reported after-care t statistics** to three decimals. With equal group sizes, the absolute mean difference is multiplied by √(n / (s₁² + s₀²)). Keeping the printed means and SDs fixed therefore multiplies the unrounded statistic by √(57/50). This determines a numerical relationship. It cannot tell which summary, if any, came from patient observations.
+Changing only the group size in a conventional two-sample *t* calculation reproduces all eight after-care test statistics to three decimals. With equal group sizes, multiply the absolute mean difference by √(n / (s₁² + s₀²)). Holding means and SDs fixed gives the same ratio √(57/50) for every unrounded statistic.
 
-The first three P values in Li do not fit an ordinary two-sided independent t test with the stated group sizes. Such a test gives P < .001 for all four comparisons. With n = 57 per arm, pooled or Welch degrees of freedom are at least 56. Even an upper bound on the probability suffices. For a Student variable T with ν degrees of freedom, E[T⁴] = 3ν²/((ν−2)(ν−4)) for ν > 4. Divide this by the fourth power of the smallest absolute t consistent with rounding. The bound is below .001 in each case. A different test, a different contrast or an incorrect label would require clarification. The paper does not specify every test in detail.
+The first three *P* values in Li conflict with ordinary two-sided independent *t* tests, which give *P* < .001 for all four comparisons. Li’s prose gives .0172 for fatigue. The [calculation](check.py) uses a conservative fourth-moment bound for a Student variable with at least 56 degrees of freedom, covering both pooled and Welch tests. A different test or contrast would need to be specified.
 
-## Evidence that would distinguish explanations
+## What would resolve this?
 
-Compare the original submissions, proofs and analysis exports. A change first introduced at typesetting would leave a different submitted table. Matching submissions would move the question earlier. Aggregate age frequencies, group assignments for complications, time-stamped summary counts and the original scoring rules would help without exposing patient identities.
+Compare the submitted tables with the proofs and analysis output. A discrepancy first introduced during typesetting would leave different submitted tables. A match already present in the submissions would move the question earlier. The group assignments for complications and aggregate age counts would also help. No patient identifiers are needed.
 
-[Return to the audit](../README.md) · [How the results entered a cancer review](../cancer-review/README.md)
+[Source coordinates](measurements.csv) · [Extraction](extract.py) · [How the breast surgery data entered a review](../cancer-review/README.md) · [Overview](../README.md)

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite the specific revision you used and the original studies linked in each case note."
-title: "Science Audit: reproducible comparisons of clinical study results"
+title: "Checking the numbers in clinical papers"
 type: software
 authors:
   - family-names: Neal
     given-names: Kevin M.
 repository-code: "https://github.com/kevinmneal/science-audit"
-abstract: "Reproducible comparisons of reported surgical outcomes, meta-analysis weights and mortality counts. OpenAI Codex assisted with discovery, extraction, analysis and writing."
+abstract: "A comparison of 40 matching surgical summaries, the contribution of a retracted study to a cancer review, and a separate check of mortality counts in a statin review. OpenAI Codex performed the search, extraction, calculations and drafting."
 keywords:
   - reproducibility
   - meta-analysis

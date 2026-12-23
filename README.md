@@ -1,41 +1,34 @@
-# Science Audit
+# Checking the numbers in clinical papers
 
-**Two operations, 40 matching results.** Compare [Table 2 of a 2024 cesarean transfusion study](https://www.wjgnet.com/2307-8960/full/v12/i1/51.htm) with [Table 4 of a 2022 breast cancer surgery study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab4). Look at mean arterial pressure in the control group. Both papers describe an increase. Both tables show the same decline.
+A [cesarean transfusion study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/) and a [breast cancer surgery study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/) each describe 100 women. **Every mean and standard deviation in the cesarean paper’s first three tables matches the breast surgery paper.** That’s 40 pairs covering mood, heart rate, blood pressure, two hormones and pain.
 
-[![Control mean arterial pressure was 15.83, 15.03 and 13.25 kPa before, during and at the end of either procedure. Each control group reportedly had 50 patients. The breast surgery paper was retracted.](assets/pressure.png)](surgery/comparison.md)
+## See it in the papers
 
-Every mean and standard deviation in the cesarean study’s first three tables matches the corresponding entry in the breast surgery report. The [publisher retracted the breast surgery study](https://doi.org/10.1155/2023/9836745) in September 2023. The notice predates the cesarean submission. It does not address this comparison.
+Open [Cheng, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824185/#T2) and [Chen, Table 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9197632/#tab4). Read the **MAP** column for the three control rows. Both papers say mean arterial pressure ended above the level recorded the day before. Both tables show it ended below.
 
-**[Compare all 40 pairs](surgery/comparison.md)** · [Check the dates and possible explanations](surgery/README.md) · [Follow the numbers into a cancer review](cancer-review/README.md)
+[![In both control groups, mean arterial pressure in kPa was 15.83 ± 2.10 the day before, 15.03 ± 3.26 during the procedure and 13.25 ± 2.82 at the end. Both Results sections describe the final value as higher than the first.](assets/pressure.png)](surgery/comparison.md)
 
-## Three checks you can repeat
+[Compare all 40 pairs](surgery/comparison.md) · [Check the chronology and possible explanations](surgery/README.md) · [Find both papers with four numbers](https://europepmc.org/search?query=%22417.42%22%20AND%20%22223.24%22%20AND%20%22278.39%22%20AND%20%22186.75%22)
 
-| Question | What the published numbers show |
+The publisher [retracted Chen’s breast surgery paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10551207/) before the cesarean journal received Cheng’s manuscript. The notice does not discuss this comparison. The published record cannot tell us how the numbers came to appear twice or whether anyone acted intentionally.
+
+## Two reviews worth checking
+
+| Review | What to look for |
 |---|---|
-| [How far does the match extend?](surgery/README.md) | Blood pressure, heart rate, two hormone concentrations, mood and pain match across the two studies. A third study of cervical cancer surgery matches the breast paper’s full mood table on 14 of 16 means and all 16 standard deviations. |
-| [How much weight did the retracted trial carry?](cancer-review/README.md) | A 2025 review gives the breast study 94.0% of the weight for depression scores and 77.9% for anxiety. Omitting it preserves the direction of both results. Neither percentage describes the review’s primary well-being analysis. |
-| [Do the mortality counts agree?](statins/README.md) | In an unrelated statin review, one row reports 8,484 deaths. The source’s entire matched cohort had 4,043. Both review numerators equal six times counts for a different endpoint. |
+| [Psychological care in cancer](cancer-review/README.md) | The retracted study contributed 100 of 723 participants and **94% of the weight** in a secondary analysis of depression scores. Leaving it out changes the estimate but preserves its direction. |
+| [Statins and mortality](statins/README.md) | In an unrelated review, a row reports **6,630 deaths** among 58,265 nonusers. The source study reports **2,246** with the same denominator. |
 
-## Run locally
+## Reproduce the comparison
 
-From this directory with Python 3.10 or later, run the offline checks. They use only the standard library.
-
-~~~sh
-python3 verify.py
-~~~
-
-To compare the surgical CSV files against the original records, allow four HTTPS downloads from the [NCBI open archive](https://registry.opendata.aws/ncbi-pmc/).
+Run this from the repository root with Python 3.10 or later. No packages are required.
 
 ~~~sh
 python3 verify.py --fetch
 ~~~
 
-The second command checks source hashes and reconstructs the numerical extracts in memory. The reviews contain graphical tables. Codex read the plotted rows and recorded the values in CSV files. The code checks the arithmetic, and each case links to the original figures for visual comparison. See [methods and source checks](METHODS.md) for details.
+This downloads four published XML records from the NCBI archive. It compares every table in the two surgical papers before reading our CSVs, then checks the matches by measure, time and group. For an offline check of the supplied data, run `python3 verify.py`.
 
-## What remains open
+The review calculations start from transcribed figures. [Methods and sources](METHODS.md) explain how to check them and how the papers were found.
 
-These are checks of published summaries. They cannot establish who prepared a table, what happened to individual patients or whether any discrepancy was intentional. The reports could share upstream material or contain production, labeling or analysis errors. No clinical recommendation follows.
-
-This is an exploratory, AI-assisted analysis. Kevin M. Neal initiated the investigation. OpenAI Codex conducted the search, extracted values, wrote and ran the analyses, and drafted the text. The checks have not undergone peer review. The [methods](METHODS.md) identify previous public interventions and search limitations. No claim of discovery priority is made.
-
-**Corrections welcome.** Please identify the article, version, table and disputed calculation. Please leave patient information, guesses about individuals and unpublished records out of public discussion. If a source changes or the comparison is mistaken, the correction should be visible in the case note and version history.
+Kevin M. Neal initiated this exploratory project. OpenAI Codex searched the literature, extracted the numbers, ran the analyses and drafted these notes. The work has not been peer reviewed. Corrections are welcome via GitHub issues. Please include the article version, table and calculation, and omit patient information.
